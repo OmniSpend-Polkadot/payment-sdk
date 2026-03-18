@@ -1,0 +1,44 @@
+{
+  "name": "@omnispend/sdk",
+  "version": "1.0.0",
+  "description": "OmniSpend SDK - Cross-chain intent payments from multiple chains",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "ethers": "^6.0.0",
+    "react": ">=18.0.0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "ethers": "^6.0.0",
+    "react": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "omnispend",
+    "cross-chain",
+    "intent",
+    "sdk",
+    "ethereum",
+    "polkadot"
+  ],
+  "license": "MIT"
+}
