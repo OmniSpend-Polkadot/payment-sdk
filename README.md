@@ -13,9 +13,21 @@ Cross-chain intent payments from multiple origin chains to any destination chain
 ## Installation
 
 ```bash
-npm install @omnispend/payment-sdk
-# or
-yarn add @omnispend/payment-sdk
+# Clone the repository
+git clone https://github.com/OmniSpend-Polkadot/payment-sdk.git
+cd omnispend-sdk
+
+# Install dependencies
+npm install
+
+# Build the SDK
+npm run build
+```
+
+Then in your project:
+
+```typescript
+import { OmniSpend, createNftMintCalldata } from "./path/to/payment-sdk/dist";
 ```
 
 ## Quick Start
